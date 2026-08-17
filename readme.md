@@ -1,3 +1,5 @@
+
+
 # gin-autorouter
 
 gin-autorouter is a middleware which could automatic mapping request url to a handler method.
@@ -6,7 +8,7 @@ gin-autorouter is a middleware which could automatic mapping request url to a ha
 the project have four main functions:
 
 * AutoRoute
-* RouteAny
+* AutoRouteAny
 * REST
 * RESTAny
 
